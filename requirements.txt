@@ -5,3 +5,5 @@ seaborn
 matplotlib
 folium
 python-dotenv
+textblob
+pyttsx3
