@@ -3,13 +3,10 @@ de dados públicos por meio de APIs externas. O projeto foi baseado no
 desafio de criar aplicações utilizando dados reais, autenticação
 opcional, paginação, estruturas JSON e visualizações interativas.
 
-O repositório está organizado em três níveis: - **Nível 2 -- APIs
-externas:** consumo de APIs para busca e análise de livros, análise de
-sentimentos e comparação de estatísticas de jogadores da NBA. - **Nível
-3 -- Dados estruturados:** cruzamento de datasets de fontes distintas
-(clima x agricultura, compras públicas, indicadores econômicos). -
-**Nível 4 -- Integrações avançadas:** dados em tempo real, autenticação
-opcional e dashboards interativos (Câmara, OpenSky e NASA).
+O repositório está organizado em três níveis: 
+- **Nível 2 - APIs externas:** consumo de APIs para busca e análise de livros, análise de sentimentos e comparação de estatísticas de jogadores da NBA.
+- **Nível 3 - Dados estruturados:** cruzamento de datasets de fontes distintas (clima x agricultura, compras públicas, indicadores econômicos).
+- **Nível 4 - Integrações avançadas:** dados em tempo real, autenticação opcional e dashboards interativos (Câmara, OpenSky e NASA).
 
 ## Funcionalidades
 
