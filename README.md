@@ -66,38 +66,38 @@ intervalos entre requisições para respeitar os limites de acesso da API.
 Localizado em
 [`nivel3/nivel3_agro/monitor_agro_clima.py`](./nivel3/nivel3_agro/monitor_agro_clima.py).
 
-Utiliza a API de agregados do IBGE (Pesquisa Agrícola Municipal) e o
-Open-Meteo para: - Buscar produção, área colhida e rendimento de uma
-cultura por UF; - Buscar precipitação e temperatura históricas por UF; -
-Gerar um gráfico comparativo entre precipitação acumulada e produção,
-com correlação; - Gerar um mapa de calor da produtividade média por UF,
-com a chuva sobreposta; - Trabalhar com séries temporais, datas e dados
-geoespaciais (malha de UFs do IBGE).
+Utiliza a API de agregados do IBGE (Pesquisa Agrícola Municipal) e o Open-Meteo para: 
+- Buscar produção, área colhida e rendimento de uma cultura por UF; 
+- Buscar precipitação e temperatura históricas por UF; 
+- Gerar um gráfico comparativo entre precipitação acumulada e produção, com correlação; 
+- Gerar um mapa de calor da produtividade média por UF, com a chuva sobreposta; 
+- Trabalhar com séries temporais, datas e dados geoespaciais (malha de UFs do IBGE).
 
 ### \| Painel de Compras Públicas Federais
 
 Localizado em
 [`nivel3/nivel3_compras/painel_compras.py`](./nivel3/nivel3_compras/painel_compras.py).
 
-Utiliza a API de Dados Abertos do Compras.gov.br para: - Consultar
-contratações e resultados de itens com paginação; - Gerar um mapa de
-calor (Folium) com o valor homologado por UF; - Criar o ranking dos 10
-fornecedores com maior valor em um período, com filtro por ramo de
-negócio (classe do catálogo); - Criar o ranking de órgãos e a evolução
-mensal dos valores; - Consultar fornecedores do SICAF por UF
-(amostra); - Utilizar cache local para reduzir requisições repetidas.
+Utiliza a API de Dados Abertos do Compras.gov.br para: 
+- Consultar contratações e resultados de itens com paginação; 
+- Gerar um mapa de calor (Folium) com o valor homologado por UF; 
+- Criar o ranking dos 10 fornecedores com maior valor em um período, com filtro por ramo de
+negócio (classe do catálogo); 
+- Criar o ranking de órgãos e a evolução mensal dos valores; 
+- Consultar fornecedores do SICAF por UF (amostra); 
+- Utilizar cache local para reduzir requisições repetidas.
 
 ### \| Dashboard de Indicadores Econômicos Brasileiros
 
 Localizado em
 [`nivel3/nivel3_economia/dashboard_economia.py`](./nivel3/nivel3_economia/dashboard_economia.py).
 
-Utiliza o Banco Central (SGS) e o IPEADATA (OData) para: - Buscar até 5
-indicadores de fontes distintas simultaneamente; - Harmonizar séries de
-frequências diferentes (diária, mensal, trimestral, anual); - Gerar
-gráficos de linhas normalizados (base 100); - Calcular a correlação
-entre dois indicadores, com dispersão e linha de tendência; - Buscar
-séries do IPEADATA pelo nome.
+Utiliza o Banco Central (SGS) e o IPEADATA (OData) para: 
+- Buscar até 5 indicadores de fontes distintas simultaneamente; 
+- Harmonizar séries de frequências diferentes (diária, mensal, trimestral, anual); 
+- Gerar gráficos de linhas normalizados (base 100); 
+- Calcular a correlação entre dois indicadores, com dispersão e linha de tendência; 
+- Buscar séries do IPEADATA pelo nome.
 
 ## Nível 4
 
@@ -106,34 +106,40 @@ séries do IPEADATA pelo nome.
 Localizado em
 [`nivel4/nivel4_camara/camara_legislativo.py`](./nivel4/nivel4_camara/camara_legislativo.py).
 
-Utiliza a API de Dados Abertos da Câmara dos Deputados para: - Buscar
-proposições por tema e ano; - Criar um ranking dos deputados que mais
-apresentaram proposições; - Consultar votações do plenário; - Analisar a
-participação dos partidos ao longo dos meses; - Gerar gráficos de barras
-e heatmaps; - Trabalhar com paginação e dados JSON aninhados; - Utilizar
-cache local para reduzir requisições repetidas.
+Utiliza a API de Dados Abertos da Câmara dos Deputados para: 
+- Buscar proposições por tema e ano; 
+- Criar um ranking dos deputados que mais apresentaram proposições; 
+- Consultar votações do plenário; 
+- Analisar a participação dos partidos ao longo dos meses; 
+- Gerar gráficos de barras e heatmaps; 
+- Trabalhar com paginação e dados JSON aninhados; 
+- Utilizar cache local para reduzir requisições repetidas.
 
 ### \| Rastreador de Voos em Tempo Real
 
 Localizado em
 [`nivel4/nivel4_opensky/rastreador_voos.py`](./nivel4/nivel4_opensky/rastreador_voos.py).
 
-Utiliza a OpenSky Network para: - Consultar aeronaves sobrevoando o
-Brasil; - Filtrar aeronaves por categoria; - Exibir posições em um mapa
-interativo; - Consultar a trajetória de uma aeronave pelo código
-ICAO24; - Gerar mapas utilizando a biblioteca Folium; - Utilizar
-autenticação opcional para a API.
+Utiliza a OpenSky Network para: 
+- Consultar aeronaves sobrevoando o Brasil; 
+- Filtrar aeronaves por categoria; 
+- Exibir posições em um mapa interativo; 
+- Consultar a trajetória de uma aeronave pelo código ICAO24; 
+- Gerar mapas utilizando a biblioteca Folium; 
+- Utilizar autenticação opcional para a API.
 
 ### \| Dashboard de Exploração Espacial
 
 Localizado em
 [`nivel4/nivel4_nasa/painel_nasa.py`](./nivel4/nivel4_nasa/painel_nasa.py).
 
-Utiliza APIs da NASA, da EONET e do Exoplanet Archive para: - Consultar
-asteroides próximos da Terra; - Comparar distância, velocidade e tamanho
-dos asteroides; - Exibir a imagem astronômica do dia; - Analisar
-exoplanetas por método de descoberta; - Exibir eventos naturais recentes
-em um mapa; - Gerar um dashboard HTML com abas interativas.
+Utiliza APIs da NASA, da EONET e do Exoplanet Archive para: 
+- Consultar asteroides próximos da Terra; 
+- Comparar distância, velocidade e tamanho dos asteroides; 
+- Exibir a imagem astronômica do dia; 
+- Analisar exoplanetas por método de descoberta; 
+- Exibir eventos naturais recentes em um mapa; 
+- Gerar um dashboard HTML com abas interativas.
 
 ## Tecnologias utilizadas
 
@@ -253,10 +259,12 @@ solicita informações conforme o exercício.
 
     python nivel2/nivel2_livros/busca_livros.py
 
-O programa permite: - Informar termos para pesquisar livros; - Consultar
-e organizar os metadados retornados pela API; - Exportar os livros
-encontrados para CSV; - Listar os 10 livros mais antigos encontrados; -
-Gerar gráficos por ano de publicação e por gênero.
+O programa permite: 
+- Informar termos para pesquisar livros; 
+- Consultar e organizar os metadados retornados pela API; 
+- Exportar os livros encontrados para CSV; 
+- Listar os 10 livros mais antigos encontrados; 
+- Gerar gráficos por ano de publicação e por gênero.
 
 Os arquivos gerados serão salvos em: `nivel2/saidas/`
 
@@ -267,11 +275,12 @@ Arquivos de saída: - `livros_busca.csv` - `10_livros_mais_antigos.csv` -
 
     python nivel2/nivel2_sentimentos/conversor_emocoes.py
 
-O programa permite: - Informar textos para análise de sentimentos; -
-Classificar os textos como positivos, negativos ou neutros; - Processar
-vários textos na mesma execução; - Utilizar a API do Hugging Face ou a
-alternativa local TextBlob; - Converter textos em áudio utilizando a
-biblioteca pyttsx3.
+O programa permite: 
+- Informar textos para análise de sentimentos; 
+- Classificar os textos como positivos, negativos ou neutros; 
+- Processar vários textos na mesma execução; 
+- Utilizar a API do Hugging Face ou a alternativa local TextBlob; 
+- Converter textos em áudio utilizando a biblioteca pyttsx3.
 
 Para finalizar a entrada de textos, pressione Enter em uma linha vazia.
 
@@ -284,9 +293,11 @@ sentimentos e arquivos de áudio no formato WAV.
 
     python nivel2/nivel2_esportes/estatisticas_nba.py
 
-O programa permite: - Informar os nomes de dois jogadores; - Selecionar
-a temporada desejada; - Consultar e comparar as estatísticas
-disponíveis; - Gerar tabelas e um gráfico comparativo.
+O programa permite: 
+- Informar os nomes de dois jogadores; 
+- Selecionar a temporada desejada; 
+- Consultar e comparar as estatísticas disponíveis; 
+- Gerar tabelas e um gráfico comparativo.
 
 Os arquivos gerados serão salvos em: `nivel2/saidas/`
 
@@ -304,19 +315,19 @@ necessários entre as requisições.
 
     python nivel3/nivel3_agro/monitor_agro_clima.py
 
-O programa permite escolher entre: - Gráfico de precipitação x produção
-(solicita UF, cultura, número de anos e, opcionalmente, os meses da
-safra); - Mapa de calor da produtividade média por UF (solicita a
-cultura e o número de anos).
+O programa permite escolher entre: 
+- Gráfico de precipitação x produção (solicita UF, cultura, número de anos e, opcionalmente, os meses da safra); 
+- Mapa de calor da produtividade média por UF (solicita a cultura e o número de anos).
 
 ### \| Painel de Compras Públicas
 
     python nivel3/nivel3_compras/painel_compras.py
 
-O programa permite escolher entre: - Mapa de calor do valor homologado
-por UF; - Ranking dos 10 maiores fornecedores, com filtro opcional por
-ramo de negócio; - Ranking de órgãos e evolução mensal; - Fornecedores
-do SICAF por UF.
+O programa permite escolher entre: 
+- Mapa de calor do valor homologado por UF; 
+- Ranking dos 10 maiores fornecedores, com filtro opcional por ramo de negócio;
+- Ranking de órgãos e evolução mensal;
+- Fornecedores do SICAF por UF.
 
 O programa solicita o período (padrão: últimos 90 dias) e o limite de
 páginas por consulta. Períodos longos geram muitas requisições; o cache
@@ -326,10 +337,10 @@ local evita repeti-las.
 
     python nivel3/nivel3_economia/dashboard_economia.py
 
-O programa permite escolher entre: - Comparar até 5 indicadores em um
-gráfico normalizado (base 100); - Calcular a correlação entre 2
-indicadores; - Buscar séries no IPEADATA pelo nome.
-
+O programa permite escolher entre: 
+- Comparar até 5 indicadores em um gráfico normalizado (base 100); 
+- Calcular a correlação entre 2 indicadores; 
+- Buscar séries no IPEADATA pelo nome.
 Os gráficos e mapas gerados serão salvos em: `nivel3/saidas/`
 
 ## Nível 4
@@ -338,36 +349,46 @@ Os gráficos e mapas gerados serão salvos em: `nivel3/saidas/`
 
     python nivel4/nivel4_camara/camara_legislativo.py
 
-O programa solicitará: - O tema da pesquisa; - O ano desejado. Ao final,
-os gráficos e arquivos gerados serão salvos em: `nivel4/saidas/`
+O programa solicitará: 
+- O tema da pesquisa; 
+- O ano desejado. 
+Ao final, os gráficos e arquivos gerados serão salvos em: `nivel4/saidas/`
 
 ### \| Rastreador de Voos - OpenSky
 
     python nivel4/nivel4_opensky/rastreador_voos.py
 
-O programa permite escolher entre: - Visualizar aeronaves sobrevoando o
-Brasil; - Consultar a trajetória de uma aeronave utilizando o ICAO24. Os
-mapas são gerados em formato HTML dentro da pasta: `nivel4/saidas/`
+O programa permite escolher entre: 
+- Visualizar aeronaves sobrevoando o Brasil; 
+- Consultar a trajetória de uma aeronave utilizando o ICAO24. 
+Os mapas são gerados em formato HTML dentro da pasta: `nivel4/saidas/`
 
 ### \| NASA
 
     python nivel4/nivel4_nasa/painel_nasa.py
 
-O programa permite escolher entre: - Gerar um gráfico sobre asteroides
-próximos da Terra; - Criar um dashboard com APOD, exoplanetas e eventos
-naturais. Os resultados são salvos em: `nivel4/saidas/`
+O programa permite escolher entre: 
+- Gerar um gráfico sobre asteroides próximos da Terra; 
+- Criar um dashboard com APOD, exoplanetas e eventos naturais. 
+Os resultados são salvos em: `nivel4/saidas/`
 
 ## Objetivos do projeto
 
-Este projeto foi desenvolvido para praticar: - Consumo de APIs REST; -
-Autenticação opcional; - Paginação de dados; - Tratamento de JSON
-aninhado; - Organização e análise de dados com Pandas; - Análise de
-sentimentos com modelos de linguagem; - Processamento de textos e
-conversão de texto em áudio; - Busca e tratamento de metadados
-bibliográficos; - Comparação de estatísticas esportivas; - Séries
-temporais, normalização e correlação entre datasets distintos; - Criação
-de gráficos estatísticos; - Criação de mapas interativos; - Geração de
-dashboards em HTML; - Uso de dados públicos reais para análise.
+Este projeto foi desenvolvido para praticar: 
+- Consumo de APIs REST; 
+- Autenticação opcional; 
+- Paginação de dados; 
+- Tratamento de JSON aninhado; 
+- Organização e análise de dados com Pandas; 
+- Análise de sentimentos com modelos de linguagem; 
+- Processamento de textos e conversão de texto em áudio; 
+- Busca e tratamento de metadados bibliográficos; 
+- Comparação de estatísticas esportivas; 
+- Séries temporais, normalização e correlação entre datasets distintos; 
+- Criação de gráficos estatísticos; 
+- Criação de mapas interativos; 
+- Geração de dashboards em HTML; 
+- Uso de dados públicos reais para análise.
 
 ## Fontes dos dados
 
